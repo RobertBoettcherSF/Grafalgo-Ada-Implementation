@@ -2,6 +2,22 @@
 
 This repository contains an Ada language implementation of the Grafalgo library, an open-source collection of graph algorithms and supporting data structures as described in the paper *Grafalgo - A Library of Graph Algorithms and Supporting Data Structures* by Jonathan Turner (2016).
 
+## Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Installation](#installation)
+- [Building the Library](#building-the-library)
+- [Usage](#usage)
+- [Test Suite](#test-suite)
+- [Running Tests](#running-tests)
+- [Project Structure](#project-structure)
+- [Implementation Details](#implementation-details)
+- [Version History](#version-history)
+- [Contributing](#contributing)
+- [License](#license)
+- [References](#references)
+
 ## Overview
 
 This Ada implementation provides a comprehensive suite of graph algorithms for use in academic, research, and production environments. The library is designed to be efficient, well-tested, and easy to integrate into Ada projects.
